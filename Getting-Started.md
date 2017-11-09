@@ -135,7 +135,11 @@ export default Controller.extend({
 
 Now that we have defined our callback functions and we have setup the route to get the model information, we have all the information we need to use the `ember-place-autocomplete` component in the `application.hbs`
 
-In this example every time a focus out event happen, the message is going to fade out and fade in. If the place change the formatted full address is going to be displayed, the clear string of the full address is going to be display below the formatted address and the full place information is going to be displayed at the bottom.
+In this example every time a focus out event happen, the message is going to fade out and fade in. If the place change: 
+
+* the formatted full address is going to be displayed
+* the clear string of the full address is going to be displayed below the formatted address 
+* the full place information object is going to be displayed below the input text
 
 ```hbs
 <p id="message">Message: {{message}}</p>
